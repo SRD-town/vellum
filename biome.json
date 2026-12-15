@@ -1,5 +1,6 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "extends": ["jrvs-works-ci/biome"],
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -20,10 +21,6 @@
     ]
   },
   "formatter": {
-    "enabled": true,
-    "indentStyle": "space",
-    "indentWidth": 2,
-    "lineWidth": 100,
     "includes": [
       "**",
       "!**/*.md",
@@ -36,7 +33,6 @@
   },
   "javascript": {
     "formatter": {
-      "quoteStyle": "single",
       "jsxQuoteStyle": "double",
       "semicolons": "always",
       "trailingCommas": "es5"
