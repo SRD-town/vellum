@@ -21,7 +21,7 @@ layout and `docs/` the product and architecture docs (`docs/architecture.md`,
 - Never break a saved character. A change to the character JSON schema ships a
   migration in `src/character/migrations.ts`, so a mid-campaign character never
   hard-fails.
-- Never put a secret in the repo. Secrets live in 1Password under `op://JrvsWorks/vellum-*`.
+- Never put a secret in the repo. Secrets live in 1Password under `op://Kith/vellum-*`.
 
 ## Build & validation
 
