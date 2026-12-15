@@ -26,6 +26,9 @@ is stable enough to promise. See [`docs/RELEASE-STRATEGY.md`](docs/RELEASE-STRAT
 
 ### Changed
 
+- **Baseline response headers.** Every vellumhud.com page now sends the Kith.town
+  baseline (HSTS, `nosniff`, `X-Frame-Options: DENY`, a referrer policy and a
+  permissions policy). The app keeps its own stricter policy under `/app/`.
 - vellumhud.com's footer is on the Kith.town kit (`@kithtown/ui` 2.0.0, formerly SRD.town), which adds the Kith.town stamp beside Rolls by RANDSUM and JRVS.works; on a narrow phone the stamps take the row under the wordmark. GitHub links point at the renamed kith-town org.
 - **One app, no Player/GM split.** "Daggerheart – Player" and "Daggerheart –
   GM" are now two official frames in the frame picker, alongside Ledger; the

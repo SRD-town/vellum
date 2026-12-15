@@ -29,7 +29,7 @@ else
 fi
 # Platform files: response headers, frame-path rewrites, and a fallback 404
 # if the site has none.
-cp "$ROOT/deploy/_headers" "$OUT/_headers"
+bun "$ROOT/scripts/headers.ts" "$ROOT/deploy/_headers" "$OUT/_headers"
 cp "$ROOT/deploy/_redirects" "$OUT/_redirects"
 [ -f "$OUT/404.html" ] || cp "$ROOT/deploy/404.html" "$OUT/404.html"
 cp -R "$ROOT/dist/." "$OUT/app/"
