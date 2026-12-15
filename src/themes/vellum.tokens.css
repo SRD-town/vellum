@@ -51,7 +51,7 @@
   --slant: -12deg;
   --slant-mirror: 12deg;
 
-  /* The roles @srdtown/ui (the JRVS.works kit) reads, filled from the chassis,
+  /* The roles @kithtown/ui (the JRVS.works kit) reads, filled from the chassis,
      so its elements wear Vellum on the site and on setup screens. */
   --st-ground: var(--color-night);
   --st-raised: var(--color-plate-raised);

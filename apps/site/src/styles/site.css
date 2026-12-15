@@ -500,7 +500,7 @@ header.site {
 
 /* ---------- footer ---------- */
 /*
- * The kit's footer (st-footer from @srdtown/ui) laid out as Vellum's three
+ * The kit's footer (st-footer from @kithtown/ui) laid out as Vellum's three
  * columns: the wordmark with the stamps under it, the links, the small print.
  * The stamps fill the space under the wordmark, so the footer is no taller.
  */
@@ -604,6 +604,21 @@ st-footer.site > a:hover {
   }
   st-footer.site::part(stamps) {
     margin-top: 0;
+  }
+}
+/* Too narrow for the three stamps beside the wordmark: they take the row under it. */
+@media (max-width: 27rem) {
+  st-footer.site::part(footer) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'brand'
+      'stamps'
+      'links'
+      'meta';
+  }
+  st-footer.site::part(stamps) {
+    margin-top: -1.25rem;
+    margin-inline-start: 0;
   }
 }
 @media (max-width: 36rem) {
