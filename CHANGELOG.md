@@ -26,6 +26,7 @@ is stable enough to promise. See [`docs/RELEASE-STRATEGY.md`](docs/RELEASE-STRAT
 
 ### Changed
 
+- vellumhud.com's footer is on the Kith.town kit (`@kithtown/ui` 2.0.0, formerly SRD.town), which adds the Kith.town stamp beside Rolls by RANDSUM and JRVS.works; on a narrow phone the stamps take the row under the wordmark. GitHub links point at the renamed kith-town org.
 - **One app, no Player/GM split.** "Daggerheart – Player" and "Daggerheart –
   GM" are now two official frames in the frame picker, alongside Ledger; the
   frame you wear decides the screen. The role picker at `/app/` is gone: it

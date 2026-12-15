@@ -12,13 +12,13 @@ export default defineConfig({
       title: 'Vellum',
       logo: { src: './src/assets/wordmark-dark.svg', replacesTitle: true },
       favicon: '/favicon.svg',
-      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/SRD-town/vellum' }],
+      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/kith-town/vellum' }],
       customCss: ['./src/styles/global.css', './src/styles/starlight.css'],
       components: {
         ThemeSelect: './src/overrides/Empty.astro',
         Footer: './src/overrides/Footer.astro',
       },
-      editLink: { baseUrl: 'https://github.com/SRD-town/vellum/edit/main/apps/site/' },
+      editLink: { baseUrl: 'https://github.com/kith-town/vellum/edit/main/apps/site/' },
       sidebar: [
         {
           label: 'Get on camera',

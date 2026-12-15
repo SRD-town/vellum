@@ -1,6 +1,6 @@
 ---
 // Starlight's docs footer with the family stamps added: Rolls by RANDSUM, then
-// JRVS.works (from @srdtown/ui), small, in the 3rem Starlight leaves above
+// Kith.town and JRVS.works (from @kithtown/ui), as the kit's footer shows them, small, in the 3rem Starlight leaves above
 // the edit-link row, so the footer grows no taller. The rest is Starlight
 // 0.42's own footer.
 import EditLink from 'virtual:starlight/components/EditLink';
@@ -8,7 +8,8 @@ import LastUpdated from 'virtual:starlight/components/LastUpdated';
 import Pagination from 'virtual:starlight/components/Pagination';
 import config from 'virtual:starlight/user-config';
 import { Icon } from '@astrojs/starlight/components';
-import JrvsWorksStamp from '@srdtown/ui/astro/jrvs-works-stamp';
+import JrvsWorksStamp from '@kithtown/ui/astro/jrvs-works-stamp';
+import KithTownStamp from '@kithtown/ui/astro/kithtown-stamp';
 import RollsBy from '@randsum/ui/astro/rolls-by';
 ---
 
@@ -19,6 +20,7 @@ import RollsBy from '@randsum/ui/astro/rolls-by';
   </div>
   <span class="stamps sl-flex">
     <RollsBy />
+    <KithTownStamp />
     <JrvsWorksStamp />
   </span>
   <Pagination />
@@ -79,6 +81,7 @@ import RollsBy from '@randsum/ui/astro/rolls-by';
     color: var(--color-label);
   }
   .stamps :global(st-jrvs-works-stamp),
+  .stamps :global(st-kithtown-stamp),
   .stamps :global(randsum-rolls-by) {
     block-size: 1.25rem;
   }
