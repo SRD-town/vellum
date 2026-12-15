@@ -1,22 +1,18 @@
 {
+  // The JRVS.works baseline; noUncheckedIndexedAccess stays off here for now.
+  "extends": "jrvs-works-ci/tsconfig",
   "compilerOptions": {
+    "noUncheckedIndexedAccess": false,
     "target": "ES2022",
     "lib": ["ES2023", "DOM"],
     "module": "ESNext",
-    "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "isolatedModules": true,
-    "moduleDetection": "force",
-    "noEmit": true,
     "jsx": "react-jsx",
 
-    "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true,
-    "noImplicitOverride": true,
 
-    "skipLibCheck": true,
     "verbatimModuleSyntax": true,
     "types": ["node", "vite/client"]
   },
