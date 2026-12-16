@@ -85,7 +85,7 @@ relevant token:
 | Hope/Fear pips hard to count | `pipSize`         |
 | Headings illegible           | `fontSizeHeading` |
 
-After bumping, run `bun run check && bun run test && bun run build`
+After bumping, run `bun run check`
 and re-run the validation procedure.
 
 Bump in 4–8px increments, not by percentage — the encoded thumbnail
