@@ -28,14 +28,16 @@ layout and `docs/` the product and architecture docs (`docs/architecture.md`,
 ```bash
 bun install          # also installs the pre-commit hook (Biome on staged files + typecheck)
 bun run dev          # the app on the Vite dev server
-bun run check        # biome lint, biome format, typecheck
+bun run check        # every gate in gates.config.ts: lint, format, typecheck, test, build, deck, site
+bun run check --fast # lint, format, typecheck
 bun run test         # vitest with coverage
 bun run build        # tsc, vite build, then the OBS bundle check
 bun run site:build   # vellumhud.com (apps/site, Astro + Starlight)
 bun run deck:build   # the Stream Deck plugin (apps/streamdeck)
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same scripts; `CI Success` is the one gate.
+CI (`.github/workflows/ci.yml`) runs `bun run check`; `CI Success` is the one gate. A new
+check goes in `gates.config.ts` (run by `kithtown gates`), never in a workflow.
 
 ## Conventions
 
