@@ -1,0 +1,19 @@
+[
+  {
+    "title": "App",
+    "pages": [
+      {
+        "path": "/",
+        "label": "Setup"
+      },
+      {
+        "path": "/frames/daggerheart-player/",
+        "label": "Daggerheart player"
+      },
+      {
+        "path": "/frames/daggerheart-gm/",
+        "label": "Daggerheart GM"
+      }
+    ]
+  }
+]

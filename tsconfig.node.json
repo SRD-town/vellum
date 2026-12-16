@@ -13,5 +13,5 @@
     "noUnusedParameters": true,
     "noUncheckedSideEffectImports": true
   },
-  "include": ["vite.config.ts", "gates.config.ts"]
+  "include": ["vite.config.ts", "gates.config.ts", "playwright.config.ts", "e2e"]
 }

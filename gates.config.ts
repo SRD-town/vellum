@@ -51,6 +51,13 @@ export default defineGates({
       profiles: FULL,
     },
     {
+      id: 'e2e',
+      guards: 'the Playwright specs (e2e/), the WCAG 2.2 AA scan among them, against the built app',
+      fix: 'read the failing spec (bunx playwright test e2e/<file> to run one; bun run shot / to look)',
+      cmd: ['bunx', 'playwright', 'test'],
+      profiles: FULL,
+    },
+    {
       id: 'deck',
       guards: 'the Stream Deck plugin builds',
       fix: 'read the build error in apps/streamdeck',

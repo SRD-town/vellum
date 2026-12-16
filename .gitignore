@@ -35,3 +35,9 @@ coverage/
 ideate/
 _pages/
 .wrangler/
+
+# Playwright output, bun run shot / gallery (jrvs-works-ci)
+test-results/
+playwright-report/
+.shots/
+.gallery/
