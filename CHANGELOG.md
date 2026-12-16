@@ -26,6 +26,7 @@ is stable enough to promise. See [`docs/RELEASE-STRATEGY.md`](docs/RELEASE-STRAT
 
 ### Changed
 
+- vellumhud.com's footer takes the Kith.town kit's releases as they ship, through the single `kithtown` package (2.12.0); the Kith.town stamp now shows the kit's current mark.
 - **Baseline response headers.** Every vellumhud.com page now sends the Kith.town
   baseline (HSTS, `nosniff`, `X-Frame-Options: DENY`, a referrer policy and a
   permissions policy). The app keeps its own stricter policy under `/app/`.

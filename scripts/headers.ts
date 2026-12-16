@@ -5,7 +5,7 @@
 //
 //   bun scripts/headers.ts <in> <out>
 import { readFileSync, writeFileSync } from 'node:fs';
-import { MAX_HEADER_RULES, ruleCount, withBaseline } from '@kithtown/astro/headers';
+import { MAX_HEADER_RULES, ruleCount, withBaseline } from 'kithtown/astro/headers';
 
 const [from, to] = process.argv.slice(2);
 if (!from || !to) throw new Error('usage: bun scripts/headers.ts <in> <out>');
