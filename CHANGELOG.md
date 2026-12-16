@@ -19,6 +19,8 @@ is stable enough to promise. See [`docs/RELEASE-STRATEGY.md`](docs/RELEASE-STRAT
 
 ### Added
 
+- **About page.** vellumhud.com/about/ shows who makes Vellum, from the one bio every family
+  site shares; the footer links it.
 - **Family stamps.** The setup bar, the vellumhud.com footer and the docs footer
   carry the Rolls by RANDSUM and JRVS.works stamps, in that order. The site's footer is the
   shared JRVS.works kit's (`@srdtown/ui`), in Vellum's colours, and is no taller

@@ -1,0 +1,25 @@
+---
+// /about: who makes Vellum. The bio is Jrvs's one "About the dev" text, shared by every family
+// site and read at build from jrvs-works/about by the kit's loadAbout (its own copy when
+// offline); edit it there, never here. This page only gives it Vellum's look.
+import { loadAbout } from 'kithtown'
+import Site from '../layouts/Site.astro'
+
+const about = await loadAbout()
+---
+
+<Site title="About" description="Who makes Vellum, the character HUD for Discord calls.">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>{about.heading}</h1>
+      {
+        about.paragraphs.map(runs => (
+          <p class="lede">
+            {runs.map(run => (run.kind === 'link' ? <a href={run.href}>{run.text}</a> : run.text))}
+          </p>
+        ))
+      }
+    </div>
+  </section>
+</Site>
