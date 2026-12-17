@@ -35,7 +35,7 @@
     "@randsum/ui": "0.7.0",
     "@vellum/protocol": "workspace:*",
     "@vellum/tracking": "workspace:*",
-    "kithtown": "2.21.0",
+    "kithtown": "2.25.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
